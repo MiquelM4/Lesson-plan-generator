@@ -44,13 +44,17 @@ while true; do
     echo "  [2] Summer"
     echo "  [3] Autumn"
     echo "  [4] Winter"
-    read -rp "Selection [1-4]: " SELECTION
+    echo "  [5] Christmas"
+    echo "  [6] Easter"
+    read -rp "Selection [1-6]: " SELECTION
     case "${SELECTION}" in
         1) SEASON="spring"; break ;;
         2) SEASON="summer"; break ;;
         3) SEASON="autumn"; break ;;
         4) SEASON="winter"; break ;;
-        *) echo "Please enter 1, 2, 3 or 4." ;;
+        5) SEASON="Xmas"; break ;;
+        6) SEASON="Easter"; break ;;
+        *) echo "Please enter 1, 2, 3, ..." ;;
     esac
 done
 
